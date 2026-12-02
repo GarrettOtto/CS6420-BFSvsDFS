@@ -90,5 +90,3 @@ This replaces the plain `cmake ..` from the Build section above — if you alrea
 2. Open the **Run and Debug** panel (or press `F5`).
 3. Select the configuration matching what you want to debug from the dropdown (e.g., **Debug prog1**).
 4. Press the green play button — VS Code will compile and launch the debugger automatically.
-
-TEST NOTES HERE TO SEE IF THEY GO TO GITHUB
